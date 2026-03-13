@@ -1,8 +1,8 @@
 # COUNTER+ Privacy Policy
 
-Effective date: March 12, 2026
+Effective date: March 13, 2026
 
-COUNTER+ is designed to work without an account and without sending your data to a remote server.
+COUNTER+ is designed to work without an account and without sending your data to remote servers controlled by us.
 
 ## Data stored on device
 
@@ -32,4 +32,6 @@ Your data stays on your device unless you export it or delete the app.
 
 ## Contact
 
-Publish this policy at your production privacy-policy URL and add your support contact details before submitting to App Review.
+If you have privacy questions, use the support page:
+
+https://springdatauk.github.io/counterplus-privacy/support.html

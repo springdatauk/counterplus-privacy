@@ -1,6 +1,6 @@
 # COUNTER+ Support
 
-Last updated: March 12, 2026
+Last updated: March 13, 2026
 
 ## Common help topics
 
@@ -16,6 +16,6 @@ Last updated: March 12, 2026
 
 ## Before submission
 
-- Host this support page at a real HTTPS URL.
-- Add your support email or support form.
-- Enter the final Support URL in App Store Connect.
+For support requests, use:
+
+https://github.com/springdatauk/counterplus-privacy/issues
